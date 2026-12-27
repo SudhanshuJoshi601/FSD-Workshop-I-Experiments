@@ -1,0 +1,30 @@
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b30b38e4465511702fa579e'),
+  matchedCount: 0,
+  modifiedCount: 0,
+  upsertedCount: 1
+}
+
+[
+  {
+    _id: ObjectId('6b30b38e4465511702fa579e'),
+    rollNo: 'CSE001',
+    age: 20,
+    branch: 'CSE',
+    name: 'Aarav Sharma'
+  }
+]
+
+[
+  'students'
+]
+
+[
+  'admin',
+  'college',
+  'config',
+  'local',
+  'studentDB',
+  'vms_db'
+]
