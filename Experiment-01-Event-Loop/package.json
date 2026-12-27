@@ -1,0 +1,9 @@
+{
+  "name": "exp1-events",
+  "version": "1.0.0",
+  "private": true,
+  "main": "event-demo.js",
+  "scripts": {
+    "start": "node event-demo.js"
+  }
+}
