@@ -1,0 +1,13 @@
+Server running at http://localhost:3000
+
+GET /students
+[{"id":1,"name":"Aarav","age":20}]
+
+POST /students
+{"id":1798353323882,"name":"Diya","age":21}
+
+PUT /students/1
+{"id":1,"name":"Diya Sharma","age":22}
+
+DELETE /students/<id>
+{"message":"Student deleted"}
