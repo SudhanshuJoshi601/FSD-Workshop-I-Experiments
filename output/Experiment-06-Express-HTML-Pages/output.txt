@@ -1,0 +1,17 @@
+Open http://localhost:3000
+
+GET /
+Home Page
+Welcome to FSD Workshop-I.
+
+GET /about
+About Page
+This site is served by Express using the fs module.
+
+GET /contact
+Contact Page
+Email: student@example.com
+
+GET /missing
+Status: 404
+Page not found
