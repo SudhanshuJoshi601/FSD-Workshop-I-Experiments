@@ -1,0 +1,10 @@
+{
+  "name": "exp02-fs",
+  "version": "1.0.0",
+  "private": true,
+  "main": "file-crud.js",
+  "scripts": {
+    "start": "node file-crud.js"
+  },
+  "type": "module"
+}

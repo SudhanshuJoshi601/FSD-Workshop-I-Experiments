@@ -1,0 +1,11 @@
+File created.
+Original content:
+FSD Workshop-I
+
+Updated content:
+FSD Workshop-I
+Learning Node.js file system module.
+
+Directory contents: [ 'notes.txt' ]
+File deleted.
+Directory deleted.
