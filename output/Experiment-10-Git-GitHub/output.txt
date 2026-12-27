@@ -1,0 +1,16 @@
+git branch --show-current
+main
+
+git remote -v
+origin  https://github.com/Gauravv110197/-FSD-Workshop-I-Experiments.git (fetch)
+origin  https://github.com/Gauravv110197/-FSD-Workshop-I-Experiments.git (push)
+
+git log --oneline --decorate -5
+22b77e7 (HEAD -> main, origin/main) experiment-9
+c84e464 experiment-8
+8cd752e experiment-7
+19d31eb experiment-6
+d55a78f experiment-5
+
+git push origin main
+Everything up-to-date
