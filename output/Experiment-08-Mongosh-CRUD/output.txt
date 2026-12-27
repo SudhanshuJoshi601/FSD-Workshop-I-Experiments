@@ -1,0 +1,52 @@
+--- insertMany ---
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b30b45a1f88750023902d8f'),
+    '1': ObjectId('6b30b45a1f88750023902d90'),
+    '2': ObjectId('6b30b45a1f88750023902d91'),
+    '3': ObjectId('6b30b45a1f88750023902d92'),
+    '4': ObjectId('6b30b45a1f88750023902d93')
+  }
+}
+
+--- age > 20 ---
+[
+  { rollNo: 'CSE102', name: 'Diya', age: 21, branch: 'CSE' },
+  { rollNo: 'CSE103', name: 'Kabir', age: 22, branch: 'IT' },
+  { rollNo: 'CSE105', name: 'Rohan', age: 23, branch: 'IT' }
+]
+
+--- updateOne ---
+{
+  acknowledged: true,
+  matchedCount: 1,
+  modifiedCount: 1
+}
+{
+  rollNo: 'CSE102',
+  name: 'Diya',
+  age: 22,
+  branch: 'CSE'
+}
+
+--- deleteOne ---
+{
+  rollNo: 'CSE104',
+  name: 'Meera',
+  age: 20,
+  branch: 'ECE'
+}
+{
+  acknowledged: true,
+  deletedCount: 1
+}
+
+Final records:
+[
+  { rollNo: 'CSE001', name: 'Aarav Sharma', age: 20, branch: 'CSE' },
+  { rollNo: 'CSE101', name: 'Aman', age: 19, branch: 'CSE' },
+  { rollNo: 'CSE102', name: 'Diya', age: 22, branch: 'CSE' },
+  { rollNo: 'CSE103', name: 'Kabir', age: 22, branch: 'IT' },
+  { rollNo: 'CSE105', name: 'Rohan', age: 23, branch: 'IT' }
+]
