@@ -1,0 +1,17 @@
+Sample Docker output:
+
+docker build -t fsd-student-api .
+Successfully built <image-id>
+Successfully tagged fsd-student-api:latest
+
+docker run --name student-api -p 3000:3000 \
+  -e MONGODB_URI=mongodb://host.docker.internal:27017/studentDB \
+  fsd-student-api
+
+docker ps
+CONTAINER ID   IMAGE              COMMAND          STATUS        PORTS
+<container-id> fsd-student-api     "npm start"      Up 1 minute   0.0.0.0:3000->3000/tcp
+
+docker logs student-api
+MongoDB connected
+API running on port 3000
