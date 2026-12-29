@@ -2,8 +2,8 @@
 
 ## Student Details
 
-- **Name:** Gaurav Singh
-- **Roll Number:** 2500320310054
+- **Name:** Sudhanshu Joshi
+- **Roll Number:** 2500320310130
 - **Branch:** ECE-A
 
 ## Aim
