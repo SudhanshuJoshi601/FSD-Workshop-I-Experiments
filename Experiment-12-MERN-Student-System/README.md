@@ -55,8 +55,8 @@ GET /health
 
 POST /api/students
 rollNo: CSE301
-name: Gaurav Singh
-age: 20
+name: Sudhanshu Joshi
+age: 19
 branch: ECE-A
 
 GET /api/students
